@@ -1,1 +1,1 @@
-# dhcpd_pools
+# puppet-dhcpd-pools
